@@ -3,206 +3,1067 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio | Junior Developer</title>
+    <meta name="theme-color" content="#0b0d10" />
+    <title>Hugo López de la Coba — Web &amp; Cross-Platform Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Hugo López de la Coba, Higher Technician in Web Development (DAW) and Cross-Platform Application Development (DAM) student in Granada, Spain. Specialized in Backend (Java, Laravel, Python), REST APIs, Docker, and custom Frontend development."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://hugona06.github.io/" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hugona06.github.io/" />
+    <meta
+      property="og:title"
+      content="Hugo López de la Coba — Web &amp; Cross-Platform Developer"
+    />
+    <meta
+      property="og:description"
+      content="Higher Technician in Web Dev (DAW) and DAM student focused on Backend architecture, REST APIs, and custom Frontend interfaces."
+    />
+    <meta
+      property="og:image"
+      content="https://hugona06.github.io/Assets/CV.jpg"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Hugo López de la Coba — Web &amp; Cross-Platform Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Technical portfolio, internship experience at FIDESOL and UGR Emprendedora, Backend/Frontend stack, and selected projects."
+    />
+    <meta
+      name="twitter:image"
+      content="https://hugona06.github.io/Assets/CV.jpg"
+    />
+
+    <!-- Inline SVG Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0d10'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%23e59934' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23eef1f4' font-family='sans-serif' font-weight='800' font-size='26'%3EHL%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="style.css" />
 
-    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Hugo López de la Coba",
+        "url": "https://hugona06.github.io/",
+        "image": "https://hugona06.github.io/Assets/CV.jpg",
+        "email": "mailto:hugodelacoba06@gmail.com",
+        "jobTitle": "Web & Cross-Platform Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "La Zubia",
+          "addressRegion": "Granada",
+          "addressCountry": "ES"
+        },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "IES Zaidín Vergeles"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "Mercedarias FP"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/hugona06",
+          "https://www.linkedin.com/in/hugo-l%C3%B3pez-de-la-coba-2b6021349/"
+        ],
+        "knowsAbout": [
+          "Java",
+          "PHP",
+          "Laravel",
+          "Python",
+          "C#",
+          "SQL",
+          "JavaScript",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "MySQL",
+          "MariaDB",
+          "Docker",
+          "Nginx",
+          "WordPress",
+          "Godot"
+        ]
+      }
+    </script>
   </head>
-  <body>
-    <section class="hero">
-      <div class="glow-effect"></div>
+  <body id="top">
+    <a class="skip-link" href="#content" data-i18n="skip">
+      Skip to main content
+    </a>
 
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="hero-greeting">Hi, my name is</p>
-          <h1 class="hero-title">Hugo López de la Coba</h1>
-          <h2 class="hero-subtitle">I build digital solutions.</h2>
-          <p class="hero-desc">
-            I'm a passionate junior developer eager to learn and build
-            exceptional digital experiences. Currently focused on improving my
-            skills, writing clean code, and tackling new challenges.
-          </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn-primary">
-              View my work <i data-feather="arrow-right"></i>
-            </a>
-            <a href="https://github.com/hugona06" class="btn-secondary">
-              <i data-feather="github"></i> GitHub
-            </a>
-          </div>
-        </div>
+    <!-- Header & Primary Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Hugo López de la Coba — Home">
+          <span class="brand-mark" aria-hidden="true">HL</span>
+          <span class="brand-name" translate="no">hugo.lopez</span>
+        </a>
 
-        <div class="hero-visual">
-          <div class="ring-outer"></div>
-          <div class="ring-inner"></div>
-          <div class="profile-core">
-            <div class="profile-inner">
-              <img src="./Assets/CV.jpg" alt="Profile Picture" />
-            </div>
+        <nav
+          class="nav-desktop"
+          aria-label="Primary navigation"
+          data-i18n-aria="nav.aria"
+        >
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#stack" data-i18n="nav.stack">Stack</a>
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-controls">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Language selector"
+            data-i18n-aria="lang.aria"
+          >
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="es"
+              aria-pressed="false"
+            >
+              ES
+            </button>
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
           </div>
+
+          <button
+            type="button"
+            class="btn-header-cv"
+            id="print-cv-btn"
+            data-i18n="nav.printCv"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 9V2h12v7" />
+              <path
+                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+              />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span>Print CV</span>
+          </button>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open navigation menu"
+            data-i18n-aria="nav.toggleOpen"
+          >
+            <svg
+              class="icon-menu"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+            <svg
+              class="icon-close"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
         </div>
       </div>
-    </section>
 
-    <section id="about" class="about">
-      <div class="container about-container">
-        <div class="section-title">
-          <h2>About Me</h2>
-        </div>
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <nav
+          class="container mobile-nav-links"
+          aria-label="Mobile menu"
+          data-i18n-aria="nav.mobileAria"
+        >
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#stack" data-i18n="nav.stack">Stack</a>
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+          <button
+            type="button"
+            class="btn btn-secondary mobile-cv-btn"
+            id="mobile-print-cv-btn"
+            data-i18n="nav.printCvFull"
+          >
+            Print / Save CV
+          </button>
+        </nav>
+      </div>
+    </header>
 
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I build web applications with a focus on writing clean back-end
-              logic and solid, modern user interfaces. I enjoy digging into how
-              things work under the hood, troubleshooting complex code, and
-              turning designs into fully functional tools. Currently focused on
-              expanding my stack and building practical, well-structured
-              projects.
-              <br /><br />
-              At the moment, I am actively seeking opportunities to contribute
-              to real-world projects, collaborate with experienced developers,
-              and continue learning from real-world challenges, also im
-              currently developing my own videogame to improve my skills and
-              gain practical experience.
+    <main id="content">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-line hero-reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status"
+                >La Zubia, Granada (Spain) · Open to junior developer
+                roles</span
+              >
+            </div>
+
+            <h1 id="hero-heading" class="hero-title hero-reveal">
+              Hugo López de la Coba
+            </h1>
+
+            <p class="hero-thesis hero-reveal" data-i18n="hero.thesis">
+              Web (DAW) &amp; Cross-Platform (DAM) Developer focused on Backend
+              architecture, REST APIs, and business logic.
             </p>
-          </div>
 
-          <div class="tech-stack">
-            <h3 class="tech-stack-title">Tech Stack & Tools</h3>
-            <ul class="tech-list">
-              <li class="tech-tag">Java</li>
-              <li class="tech-tag">PHP</li>
-              <li class="tech-tag">Laravel</li>
-              <li class="tech-tag">JavaScript ES6+</li>
-              <li class="tech-tag">Node.js</li>
-              <li class="tech-tag">HTML5</li>
-              <li class="tech-tag">CSS3</li>
-              <li class="tech-tag">GSAP</li>
-              <li class="tech-tag">APIRest</li>
-              <li class="tech-tag">Tailwind CSS</li>
-              <li class="tech-tag">Python</li>
-              <li class="tech-tag">MariaDB</li>
-              <li class="tech-tag">MySQL</li>
-              <li class="tech-tag">Git & GitHub</li>
-              <li class="tech-tag">CI/CD</li>
-              <li class="tech-tag">Docker</li>
-              <li class="tech-tag">Godot</li>
-              <li class="tech-tag">Adobe Illustrator</li>
-              <li class="tech-tag">GIMP</li>
-              <li class="tech-tag">Photoshop</li>
-              <li class="tech-tag">Figma</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
+            <p class="hero-summary hero-reveal" data-i18n="hero.summary">
+              I combine formal training in web and cross-platform software
+              development with hands-on internship experience at FIDESOL and UGR
+              Emprendedora. I enjoy understanding how systems work under the
+              hood, writing clean code, and shipping custom interfaces to
+              production.
+            </p>
 
-    <section id="projects" class="projects">
-      <div class="container">
-        <div class="section-title">
-          <h2>Featured Projects</h2>
-        </div>
-
-        <div class="projects-list">
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="./Assets/visit italy.png" alt="Project 1 Preview" />
-            </div>
-
-            <div class="project-content">
-              <p class="project-category">FrontEnd Development</p>
-              <h3 class="project-title">Web Development Project</h3>
-              <p class="project-desc">
-                A responsive website built with modern web technologies, with a
-                focus on user experience and simplicity whitout sacrificing
-                style. The project was developed using HTML, CSS, and GSAP for
-                smooth animations and transitions. The design was created to
-                mimic a gubernamental but modern style.
-              </p>
-
-              <ul class="project-tech">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>GSAP</li>
-              </ul>
+            <div class="hero-actions hero-reveal">
               <a
-                href="./visit italy/index.html"
-                target="_blank"
-                rel="noopener"
-                title="Live Preview"
-                ><i data-feather="external-link"></i
-              ></a>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image-wrapper">
-              <img src="./Assets/Cupula.png" alt="Project 2 Preview" />
-            </div>
-
-            <div class="project-content">
-              <p class="project-category">FrontEnd Development</p>
-              <h3 class="project-title">Web Development Project</h3>
-              <p class="project-desc">
-                A reponsive webstive base of an imaginary restaurant, built with
-                modern web technologies, to recreate a simple but elegant design
-                for a high-end restaurant. The project was developed using HTML,
-                CSS, and iframes
-              </p>
-
-              <ul class="project-tech">
-                <li>HTML5</li>
-                <li>CSS3</li>
-              </ul>
-
-              <div class="project-links">
+                href="#projects"
+                class="btn btn-primary"
+                data-i18n="hero.ctaProjects"
+              >
+                Explore Projects
+              </a>
+              <a
+                href="#contact"
+                class="btn btn-secondary"
+                data-i18n="hero.ctaContact"
+              >
+                Get in Touch
+              </a>
+              <div class="hero-socials">
                 <a
-                  href="./Cupula/Index.html"
+                  href="https://github.com/hugona06"
                   target="_blank"
-                  rel="noopener"
-                  title="Live Preview"
-                  ><i data-feather="external-link"></i
-                ></a>
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Hugo López de la Coba's GitHub profile"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/hugo-l%C3%B3pez-de-la-coba-2b6021349/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-link"
+                  aria-label="Hugo López de la Coba's LinkedIn profile"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </a>
               </div>
             </div>
           </div>
+
+          <aside
+            class="hero-dossier hero-reveal"
+            aria-label="Personal technical dossier"
+            data-i18n-aria="hero.dossierAria"
+          >
+            <div class="portrait-frame">
+              <img
+                src="./Assets/CV.jpg"
+                alt="Portrait of Hugo López de la Coba"
+                width="1696"
+                height="2306"
+                fetchpriority="high"
+                decoding="async"
+                data-i18n-alt="hero.photoAlt"
+              />
+            </div>
+
+            <dl class="dossier-specs">
+              <div class="spec-row">
+                <dt data-i18n="dossier.roleLabel">Qualification</dt>
+                <dd data-i18n="dossier.roleVal">
+                  Higher Technician in Web Dev (DAW) · DAM Student
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="dossier.focusLabel">Focus</dt>
+                <dd data-i18n="dossier.focusVal">
+                  Backend, REST APIs &amp; Custom Frontend
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="dossier.stackLabel">Core Stack</dt>
+                <dd translate="no">
+                  Java · PHP / Laravel · Python · JS · Docker
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="dossier.langLabel">Languages</dt>
+                <dd data-i18n="dossier.langVal">
+                  Spanish (Native) · English (Fluent)
+                </dd>
+              </div>
+            </dl>
+          </aside>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <footer class="footer">
+      <!-- Experience Section -->
+      <section id="experience" class="section" aria-labelledby="exp-heading">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="exp-heading" class="section-title" data-i18n="exp.title">
+              Work Experience
+            </h2>
+            <p class="section-lead" data-i18n="exp.lead">
+              Hands-on experience in corporate web development, API integration,
+              and fast-paced teamwork.
+            </p>
+          </div>
+
+          <ol class="ledger-list">
+            <li class="ledger-item reveal-item">
+              <div class="ledger-meta">
+                <time
+                  class="ledger-period"
+                  datetime="2026-02/2026-05"
+                  data-i18n="exp.ugr.date"
+                >
+                  Feb 2026 – May 2026
+                </time>
+                <span class="ledger-org" translate="no">UGR Emprendedora</span>
+                <span class="ledger-location" data-i18n="exp.locationGranada"
+                  >Granada, Spain</span
+                >
+              </div>
+              <div class="ledger-body">
+                <h3 class="ledger-role" data-i18n="exp.ugr.role">
+                  Web Developer Intern
+                </h3>
+                <ul class="ledger-points">
+                  <li data-i18n="exp.ugr.p1">
+                    Development, layout, and administration of corporate
+                    WordPress websites.
+                  </li>
+                  <li data-i18n="exp.ugr.p2">
+                    Implementation of custom interfaces using HTML, CSS, and
+                    JavaScript tailored to each project.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="ledger-item reveal-item">
+              <div class="ledger-meta">
+                <time
+                  class="ledger-period"
+                  datetime="2025-04/2025-05"
+                  data-i18n="exp.fidesol.date"
+                >
+                  Apr 2025 – May 2025
+                </time>
+                <span class="ledger-org" translate="no">FIDESOL</span>
+                <span class="ledger-location" data-i18n="exp.locationGranada"
+                  >Granada, Spain</span
+                >
+              </div>
+              <div class="ledger-body">
+                <h3 class="ledger-role" data-i18n="exp.fidesol.role">
+                  Web Developer Intern
+                </h3>
+                <ul class="ledger-points">
+                  <li data-i18n="exp.fidesol.p1">
+                    Development of custom Frontend interfaces with HTML, CSS,
+                    and JavaScript.
+                  </li>
+                  <li data-i18n="exp.fidesol.p2">
+                    Built an interactive country search application consuming an
+                    external REST API with asynchronous JSON processing and
+                    dynamic DOM rendering.
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section
+        id="projects"
+        class="section section-alt"
+        aria-labelledby="proj-heading"
+      >
+        <div class="container">
+          <div class="section-header section-header-split">
+            <div>
+              <h2
+                id="proj-heading"
+                class="section-title"
+                data-i18n="proj.title"
+              >
+                Selected Projects
+              </h2>
+              <p class="section-lead" data-i18n="proj.lead">
+                Web applications and personal software projects in progress.
+              </p>
+            </div>
+
+            <div
+              class="filter-bar"
+              role="group"
+              aria-label="Filter projects by category"
+              data-i18n-aria="proj.filterAria"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+                aria-pressed="true"
+                data-i18n="proj.filterAll"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="frontend"
+                aria-pressed="false"
+                data-i18n="proj.filterFrontend"
+              >
+                Frontend &amp; UI
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="gamedev"
+                aria-pressed="false"
+                data-i18n="proj.filterGame"
+              >
+                Game Dev
+              </button>
+            </div>
+          </div>
+
+          <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+          <div class="projects-grid">
+            <!-- Project 1: Visit Italy -->
+            <article class="project-entry reveal-item" data-category="frontend">
+              <a
+                href="./visit%20italy/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-media"
+                aria-label="Open Visit Italy live preview in a new tab"
+                data-i18n-aria="proj.visitItaly.previewAria"
+              >
+                <img
+                  src="./Assets/visit italy.png"
+                  alt="Screenshot of Visit Italy homepage featuring an Italian coastal cliffside town and primary action buttons"
+                  width="1296"
+                  height="597"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.visitItaly.alt"
+                />
+              </a>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span class="project-kind" data-i18n="proj.visitItaly.kind"
+                    >Multi-page Tourism Portal</span
+                  >
+                  <span class="project-state" data-i18n="proj.stateLive"
+                    >Live Demo</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">Visit Italy</h3>
+
+                <p class="project-desc" data-i18n="proj.visitItaly.desc">
+                  Multi-page website modeled after a national tourism office
+                  portal. Features an interactive mosaic gallery animated with
+                  GSAP Flip (smooth grid state transitions), a historical
+                  timeline, destination directory, curated routes, and an
+                  embedded contact map.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                  <li>GSAP &amp; Flip</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="./visit%20italy/index.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link"
+                    data-i18n="proj.openDemo"
+                  >
+                    <span>Live Preview</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/hugona06/hugona06.github.io/tree/main/visit%20italy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link action-link-muted"
+                    data-i18n="proj.viewCode"
+                  >
+                    <span>Source</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: La Cúpula -->
+            <article class="project-entry reveal-item" data-category="frontend">
+              <a
+                href="./Cupula/Index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-media"
+                aria-label="Open La Cúpula live preview in a new tab"
+                data-i18n-aria="proj.cupula.previewAria"
+              >
+                <img
+                  src="./Assets/Cupula.png"
+                  alt="Screenshot of La Cúpula restaurant homepage with warm candlelight table photography and reservation button"
+                  width="1294"
+                  height="595"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.cupula.alt"
+                />
+              </a>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span class="project-kind" data-i18n="proj.cupula.kind"
+                    >Fine Dining Corporate Site</span
+                  >
+                  <span class="project-state" data-i18n="proj.stateLive"
+                    >Live Demo</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">La Cúpula</h3>
+
+                <p class="project-desc" data-i18n="proj.cupula.desc">
+                  Full multi-page website for a fictional fine-dining restaurant
+                  set in Granada. Built across 8 HTML pages and 7 modular CSS
+                  stylesheets, featuring CSS-only responsive navigation, tasting
+                  menus, department-based team pages, and a reservation view.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>HTML5</li>
+                  <li>CSS3 Modular</li>
+                  <li>Responsive UI</li>
+                  <li>Iframes</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="./Cupula/Index.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link"
+                    data-i18n="proj.openDemo"
+                  >
+                    <span>Live Preview</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/hugona06/hugona06.github.io/tree/main/Cupula"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link action-link-muted"
+                    data-i18n="proj.viewCode"
+                  >
+                    <span>Source</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Godot Indie Game -->
+            <article class="project-entry reveal-item" data-category="gamedev">
+              <div class="project-media project-media-static">
+                <img
+                  src="./Assets/Devster.png"
+                  alt="Screenshot of Devster, an indie video game currently in development with Godot Engine"
+                  width="652"
+                  height="361"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.godot.alt"
+                />
+              </div>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span class="project-kind" data-i18n="proj.godot.kind"
+                    >Cross-Platform Development</span
+                  >
+                  <span
+                    class="project-state project-state-wip"
+                    data-i18n="proj.stateWip"
+                    >In Development</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">Devster</h3>
+
+                <p class="project-desc" data-i18n="proj.godot.desc">
+                  Personal project currently in active development to deepen
+                  skills in systems architecture, object-oriented programming,
+                  state machines, physics, and scene composition beyond the
+                  browser.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>Godot Engine</li>
+                  <li>Gameplay Logic</li>
+                  <li>Scene Architecture</li>
+                </ul>
+
+                <div class="project-actions">
+                  <span class="private-badge" data-i18n="proj.godot.private">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    Private repository — in active development
+                  </span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stack & Competencies Section -->
+      <section id="stack" class="section" aria-labelledby="stack-heading">
+        <div class="container">
+          <div class="section-header">
+            <h2
+              id="stack-heading"
+              class="section-title"
+              data-i18n="stack.title"
+            >
+              Tech Stack &amp; Competencies
+            </h2>
+            <p class="section-lead" data-i18n="stack.lead">
+              Core languages, frameworks, databases, and deployment tools I use
+              across the stack.
+            </p>
+          </div>
+
+          <div class="stack-grid">
+            <div class="stack-group reveal-item">
+              <h3 class="stack-group-title" data-i18n="stack.backend">
+                Backend &amp; Languages
+              </h3>
+              <ul class="stack-tags" translate="no">
+                <li>Java</li>
+                <li>PHP</li>
+                <li>Laravel</li>
+                <li>Python</li>
+                <li>C#</li>
+                <li>SQL</li>
+                <li>API REST</li>
+              </ul>
+            </div>
+
+            <div class="stack-group reveal-item">
+              <h3 class="stack-group-title" data-i18n="stack.frontend">
+                Frontend &amp; UI
+              </h3>
+              <ul class="stack-tags" translate="no">
+                <li>JavaScript ES6+</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Tailwind CSS</li>
+                <li>GSAP</li>
+                <li>WordPress</li>
+              </ul>
+            </div>
+
+            <div class="stack-group reveal-item">
+              <h3 class="stack-group-title" data-i18n="stack.infra">
+                Databases &amp; Infrastructure
+              </h3>
+              <ul class="stack-tags" translate="no">
+                <li>MySQL</li>
+                <li>MariaDB</li>
+                <li>Docker</li>
+                <li>Nginx</li>
+                <li>WSL</li>
+                <li>Git &amp; GitHub</li>
+                <li>CI/CD</li>
+              </ul>
+            </div>
+
+            <div class="stack-group reveal-item">
+              <h3 class="stack-group-title" data-i18n="stack.tools">
+                Design, Engines &amp; Workflow
+              </h3>
+              <ul class="stack-tags" translate="no">
+                <li>Godot</li>
+                <li>Figma</li>
+                <li>Illustrator</li>
+                <li>Photoshop</li>
+                <li>GIMP</li>
+                <li data-i18n="stack.aiAgents" translate="yes">
+                  AI Agent Workflows
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="competencies-bar reveal-item">
+            <div class="comp-block">
+              <h3 class="comp-title" data-i18n="comp.softTitle">
+                Core Strengths
+              </h3>
+              <p class="comp-text" data-i18n="comp.softList">
+                Problem Solving · Fast Learner · Critical Thinking · Teamwork ·
+                Stress Management &amp; Adaptability
+              </p>
+            </div>
+            <div class="comp-block">
+              <h3 class="comp-title" data-i18n="comp.langTitle">Languages</h3>
+              <p class="comp-text" data-i18n="comp.langList">
+                Spanish (Native) · English (Fluent oral and written)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section
+        id="education"
+        class="section section-alt"
+        aria-labelledby="edu-heading"
+      >
+        <div class="container">
+          <div class="section-header">
+            <h2 id="edu-heading" class="section-title" data-i18n="edu.title">
+              Education
+            </h2>
+            <p class="section-lead" data-i18n="edu.lead">
+              Technical foundation and ongoing specialization in web and
+              cross-platform engineering.
+            </p>
+          </div>
+
+          <ol class="ledger-list ledger-compact">
+            <li class="ledger-item reveal-item">
+              <div class="ledger-meta">
+                <time
+                  class="ledger-period"
+                  datetime="2026"
+                  data-i18n="edu.dam.date"
+                  >2026 – Present</time
+                >
+                <span class="ledger-org" translate="no">Mercedarias FP</span>
+              </div>
+              <div class="ledger-body">
+                <h3 class="ledger-role" data-i18n="edu.dam.title">
+                  CFGS Cross-Platform Application Development (DAM)
+                </h3>
+                <p class="ledger-note" data-i18n="edu.dam.note">
+                  Expanding into multiplatform architecture, object-oriented
+                  logic, and data access layers.
+                </p>
+              </div>
+            </li>
+
+            <li class="ledger-item reveal-item">
+              <div class="ledger-meta">
+                <time class="ledger-period" datetime="2024/2026"
+                  >2024 – 2026</time
+                >
+                <span class="ledger-org" translate="no"
+                  >IES Zaidín Vergeles</span
+                >
+              </div>
+              <div class="ledger-body">
+                <h3 class="ledger-role" data-i18n="edu.daw.title">
+                  CFGS Web Application Development (DAW)
+                </h3>
+                <p class="ledger-note" data-i18n="edu.daw.note">
+                  Higher Technician degree focused on server-side development,
+                  client interfaces, databases, and web deployment.
+                </p>
+              </div>
+            </li>
+
+            <li class="ledger-item reveal-item">
+              <div class="ledger-meta">
+                <time class="ledger-period" datetime="2022/2024"
+                  >2022 – 2024</time
+                >
+                <span class="ledger-org" translate="no"
+                  >IES Pedro Soto de Rojas</span
+                >
+              </div>
+              <div class="ledger-body">
+                <h3 class="ledger-role" data-i18n="edu.bach.title">
+                  Technological Baccalaureate
+                </h3>
+                <p class="ledger-note" data-i18n="edu.bach.note">
+                  Science and technology track.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="site-footer">
       <div class="container">
-        <h2 class="footer-title">Get In Touch</h2>
-        <p class="footer-desc">
-          I'm currently looking for new opportunities as a junior developer. My
-          inbox is always open. Whether you have a question or just want to say
-          hi, I'll try my best to get back to you!
-        </p>
-        <a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=hugodelacoba06@gmail.com"
-          target="_blank"
-          rel="noopener"
-          class="btn-contact"
-        >
-          Say Hello
-        </a>
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <h2 class="footer-heading" data-i18n="contact.title">
+              Let's talk about your next project or team
+            </h2>
+            <p class="footer-copy" data-i18n="contact.desc">
+              I am open to junior developer opportunities (Backend, Full-Stack,
+              or Cross-Platform) and technical collaborations. Quick replies via
+              email or LinkedIn.
+            </p>
 
-        <div class="footer-socials">
-          <a href="#"><i data-feather="github"></i></a>
-          <a href="#"><i data-feather="linkedin"></i></a>
+            <div class="footer-actions">
+              <a
+                href="mailto:hugodelacoba06@gmail.com"
+                class="btn btn-primary"
+                data-i18n="contact.sendEmail"
+              >
+                Send Email
+              </a>
+              <button
+                type="button"
+                class="btn btn-secondary"
+                id="copy-email-btn"
+                data-email="hugodelacoba06@gmail.com"
+                data-i18n="contact.copyEmail"
+              >
+                Copy Address
+              </button>
+            </div>
+            <p
+              class="copy-feedback"
+              id="copy-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <div class="footer-details">
+            <dl class="contact-list">
+              <div>
+                <dt data-i18n="contact.emailLabel">Email</dt>
+                <dd>
+                  <a href="mailto:hugodelacoba06@gmail.com"
+                    >hugodelacoba06@gmail.com</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="contact.phoneLabel">Phone</dt>
+                <dd><a href="tel:+34662189157">+34 662 18 91 57</a></dd>
+              </div>
+              <div>
+                <dt data-i18n="contact.locationLabel">Location</dt>
+                <dd data-i18n="contact.locationVal">
+                  La Zubia, Granada (Spain)
+                </dd>
+              </div>
+              <div>
+                <dt data-i18n="contact.linksLabel">Links</dt>
+                <dd class="footer-links-inline">
+                  <a
+                    href="https://github.com/hugona06"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >
+                  <span aria-hidden="true">·</span>
+                  <a
+                    href="https://www.linkedin.com/in/hugo-l%C3%B3pez-de-la-coba-2b6021349/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >LinkedIn</a
+                  >
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p data-i18n="footer.rights">
+            © 2026 Hugo López de la Coba. Personal portfolio.
+          </p>
+          <a href="#top" class="back-top" data-i18n="footer.backTop"
+            >Back to top</a
+          >
         </div>
       </div>
     </footer>
 
-    <script>
-      feather.replace();
-    </script>
+    <!-- GSAP & ScrollTrigger -->
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    ></script>
+    <script defer src="main.js"></script>
   </body>
 </html>
