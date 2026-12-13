@@ -528,6 +528,15 @@
               <button
                 type="button"
                 class="filter-btn"
+                data-filter="desktop"
+                aria-pressed="false"
+                data-i18n="proj.filterDesktop"
+              >
+                Desktop Apps
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
                 data-filter="gamedev"
                 aria-pressed="false"
                 data-i18n="proj.filterGame"
@@ -715,7 +724,90 @@
               </div>
             </article>
 
-            <!-- Project 3: Godot Indie Game -->
+            <!-- Project 3: Chat Game Controller -->
+            <article class="project-entry reveal-item" data-category="desktop">
+              <a
+                href="https://github.com/hugona06/Chat-Game-Controller"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-media project-media-contain"
+                aria-label="Open Chat Game Controller repository on GitHub in a new tab"
+                data-i18n-aria="proj.chatController.previewAria"
+              >
+                <img
+                  src="./Assets/Chat game controller.png"
+                  alt="Screenshot of Chat Game Controller desktop interface showing Twitch and TikTok Live channel cards and start, stop, and F12 pause controls"
+                  width="532"
+                  height="252"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.chatController.alt"
+                />
+              </a>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span
+                    class="project-kind"
+                    data-i18n="proj.chatController.kind"
+                    >Windows Desktop App</span
+                  >
+                  <span class="project-state" data-i18n="proj.stateOpenSource"
+                    >Open Source</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">
+                  Chat Game Controller
+                </h3>
+
+                <p class="project-desc" data-i18n="proj.chatController.desc">
+                  Windows desktop application built in Python that lets Twitch
+                  (anonymous IRC) and TikTok Live viewers control any game in
+                  real time. Includes an F12 panic button, turn-based and chaos
+                  modes, window isolation, per-command async anti-spam queues,
+                  custom input mapping, and rank-based permissions.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>asyncio</li>
+                  <li>CustomTkinter</li>
+                  <li>Win32 &amp; DirectInput</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/hugona06/Chat-Game-Controller"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link"
+                    data-i18n="proj.viewRepo"
+                  >
+                    <span>View on GitHub</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Godot Indie Game -->
             <article class="project-entry reveal-item" data-category="gamedev">
               <div class="project-media project-media-static">
                 <img
@@ -746,8 +838,7 @@
                 <p class="project-desc" data-i18n="proj.godot.desc">
                   Personal project currently in active development to deepen
                   skills in systems architecture, object-oriented programming,
-                  state machines, physics, and scene composition beyond the
-                  browser.
+                  state machines, physics, and scene composition.
                 </p>
 
                 <ul class="tag-row" aria-label="Technologies used">

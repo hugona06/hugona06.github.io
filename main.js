@@ -59,11 +59,14 @@
       "proj.filterAria": "Filtrar proyectos por categoría",
       "proj.filterAll": "Todos",
       "proj.filterFrontend": "Frontend & UI",
+      "proj.filterDesktop": "Apps de Escritorio",
       "proj.filterGame": "Videojuegos",
       "proj.stateLive": "Demo en vivo",
+      "proj.stateOpenSource": "Código abierto",
       "proj.stateWip": "En desarrollo",
       "proj.openDemo": "Ver demo",
       "proj.viewCode": "Código",
+      "proj.viewRepo": "Ver en GitHub",
       "proj.visitItaly.kind": "Portal Turístico Multipágina",
       "proj.visitItaly.previewAria":
         "Abrir vista previa de Visit Italy en nueva pestaña",
@@ -78,12 +81,19 @@
         "Captura de portada de La Cúpula con ambiente nocturno de restaurante en tonos cálidos y botón de reserva",
       "proj.cupula.desc":
         "Sitio web completo para un restaurante ficticio de alta cocina ambientado en Granada. Estructurado con 8 páginas HTML y 7 hojas CSS modulares, navegación responsive sin JavaScript, carta gastronómica, equipo dividido por áreas y página de reservas con mapa integrado.",
+      "proj.chatController.kind": "App de Escritorio Windows",
+      "proj.chatController.previewAria":
+        "Abrir repositorio de Chat Game Controller en GitHub en nueva pestaña",
+      "proj.chatController.alt":
+        "Captura de la interfaz de Chat Game Controller con las tarjetas de Twitch y TikTok Live y los controles de inicio, parada y pausa con F12",
+      "proj.chatController.desc":
+        "Aplicación de escritorio para Windows desarrollada en Python que permite a los espectadores de Twitch (IRC anónimo) y TikTok Live controlar cualquier juego en tiempo real. Incluye botón del pánico (F12), modo por turnos y modo caos, aislamiento de ventana, colas asíncronas anti-spam, mapeo personalizado y permisos por rango.",
       "proj.godot.kind": "Desarrollo Multiplataforma",
       "proj.godot.title": "Devster",
       "proj.godot.alt":
         "Captura de Devster, un videojuego indie actualmente en desarrollo con Godot Engine",
       "proj.godot.desc":
-        "Proyecto personal en curso para profundizar en arquitectura de sistemas, programación orientada a objetos, máquinas de estados, físicas y composición de escenas fuera del entorno web tradicional.",
+        "Proyecto personal en curso para profundizar en arquitectura de sistemas, programación orientada a objetos, máquinas de estados, físicas y composición de escenas.",
       "proj.godot.private": "Repositorio privado — en desarrollo activo",
       "stack.title": "Stack técnico y competencias",
       "stack.lead":
@@ -185,11 +195,14 @@
       "proj.filterAria": "Filter projects by category",
       "proj.filterAll": "All",
       "proj.filterFrontend": "Frontend & UI",
+      "proj.filterDesktop": "Desktop Apps",
       "proj.filterGame": "Game Dev",
       "proj.stateLive": "Live Demo",
+      "proj.stateOpenSource": "Open Source",
       "proj.stateWip": "In Development",
       "proj.openDemo": "Live Preview",
       "proj.viewCode": "Source",
+      "proj.viewRepo": "View on GitHub",
       "proj.visitItaly.kind": "Multi-page Tourism Portal",
       "proj.visitItaly.previewAria":
         "Open Visit Italy live preview in a new tab",
@@ -203,6 +216,13 @@
         "Screenshot of La Cúpula restaurant homepage with warm candlelight table photography and reservation button",
       "proj.cupula.desc":
         "Full multi-page website for a fictional fine-dining restaurant set in Granada. Built across 8 HTML pages and 7 modular CSS stylesheets, featuring CSS-only responsive navigation, tasting menus, department-based team pages, and a reservation view.",
+      "proj.chatController.kind": "Windows Desktop App",
+      "proj.chatController.previewAria":
+        "Open Chat Game Controller repository on GitHub in a new tab",
+      "proj.chatController.alt":
+        "Screenshot of Chat Game Controller desktop interface showing Twitch and TikTok Live channel cards and start, stop, and F12 pause controls",
+      "proj.chatController.desc":
+        "Windows desktop application built in Python that lets Twitch (anonymous IRC) and TikTok Live viewers control any game in real time. Includes an F12 panic button, turn-based and chaos modes, window isolation, per-command async anti-spam queues, custom input mapping, and rank-based permissions.",
       "proj.godot.kind": "Cross-Platform Development",
       "proj.godot.title": "Devster",
       "proj.godot.alt":
@@ -408,7 +428,7 @@
 
     const params = new URLSearchParams(window.location.search);
     const initialCategory = params.get("category");
-    const validCategories = ["all", "frontend", "gamedev"];
+    const validCategories = ["all", "frontend", "desktop", "gamedev"];
     if (initialCategory && validCategories.includes(initialCategory)) {
       setFilter(initialCategory, false);
     }

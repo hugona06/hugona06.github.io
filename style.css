@@ -788,6 +788,16 @@ ol {
   }
 }
 
+.project-media-contain {
+  background-color: #0f1117;
+
+  & img {
+    object-fit: contain;
+    object-position: center;
+    background-color: #0f1117;
+  }
+}
+
 .project-info {
   padding: 24px 26px;
   display: flex;
