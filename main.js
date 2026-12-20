@@ -62,11 +62,21 @@
       "proj.filterDesktop": "Apps de Escritorio",
       "proj.filterGame": "Videojuegos",
       "proj.stateLive": "Demo en vivo",
+      "proj.stateLiveApp": "App publicada",
       "proj.stateOpenSource": "Código abierto",
       "proj.stateWip": "En desarrollo",
       "proj.openDemo": "Ver demo",
+      "proj.openLive": "Ver en vivo",
       "proj.viewCode": "Código",
       "proj.viewRepo": "Ver en GitHub",
+      "proj.djmyx.kind": "Estudio DJ Web & Motor de Audio",
+      "proj.djmyx.previewAria":
+        "Abrir la aplicación web de DJMyX en nueva pestaña",
+      "proj.djmyx.alt":
+        "Logotipo de DJMyX con icono de vinilo verde sobre fondo oscuro de cabina",
+      "proj.djmyx.desc":
+        "Estudio DJ y separador de stems de código abierto en el navegador, estructurado como monorepo con motor de audio propio en TypeScript (@djmyx/audio-engine) y frontend en React/TSX. Integra las APIs de Audius y Jamendo con validación automática de licencias y atribución, separación espectral 2-Stems (STFT/DSP) en Web Workers sin servidor propio, detección de BPM, exportación .WAV con metadatos RIFF y despliegue continuo mediante GitHub Actions.",
+      "proj.djmyx.tagApis": "Uso de APIs",
       "proj.visitItaly.kind": "Portal Turístico Multipágina",
       "proj.visitItaly.previewAria":
         "Abrir vista previa de Visit Italy en nueva pestaña",
@@ -101,6 +111,7 @@
       "stack.backend": "Backend y Lenguajes",
       "stack.frontend": "Frontend y UI",
       "stack.infra": "Bases de Datos y Sistemas",
+      "stack.apiUsage": "Uso de APIs",
       "stack.tools": "Diseño, Motores y Flujo",
       "stack.aiAgents": "Agentes de IA",
       "comp.softTitle": "Competencias clave",
@@ -198,11 +209,20 @@
       "proj.filterDesktop": "Desktop Apps",
       "proj.filterGame": "Game Dev",
       "proj.stateLive": "Live Demo",
+      "proj.stateLiveApp": "Live App",
       "proj.stateOpenSource": "Open Source",
       "proj.stateWip": "In Development",
       "proj.openDemo": "Live Preview",
+      "proj.openLive": "See It Live",
       "proj.viewCode": "Source",
       "proj.viewRepo": "View on GitHub",
+      "proj.djmyx.kind": "Web DJ Studio & Audio Engine",
+      "proj.djmyx.previewAria": "Open DJMyX live app in a new tab",
+      "proj.djmyx.alt":
+        "DJMyX logo featuring a green vinyl deck icon and dark studio backdrop",
+      "proj.djmyx.desc":
+        "Open-source browser-based DJ studio and stem separator structured as a monorepo with a custom TypeScript audio engine (@djmyx/audio-engine) and a React/TSX interface. Integrates Audius and Jamendo APIs with automated per-track license validation and attribution, local 2-stem spectral separation (STFT/DSP) via Web Workers with no backend required, BPM detection, .WAV export with RIFF metadata, and automated GitHub Actions deployment.",
+      "proj.djmyx.tagApis": "API Integration",
       "proj.visitItaly.kind": "Multi-page Tourism Portal",
       "proj.visitItaly.previewAria":
         "Open Visit Italy live preview in a new tab",
@@ -236,6 +256,7 @@
       "stack.backend": "Backend & Languages",
       "stack.frontend": "Frontend & UI",
       "stack.infra": "Databases & Infrastructure",
+      "stack.apiUsage": "API Integration",
       "stack.tools": "Design, Engines & Workflow",
       "stack.aiAgents": "AI Agent Workflows",
       "comp.softTitle": "Core Strengths",

@@ -798,6 +798,23 @@ ol {
   }
 }
 
+.project-media-djmyx {
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background:
+    radial-gradient(circle at 24% 50%, rgba(30, 215, 96, 0.16), transparent 52%),
+    radial-gradient(circle at 78% 50%, rgba(56, 189, 248, 0.14), transparent 52%),
+    #080a0d;
+
+  & img {
+    width: min(72%, 280px);
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+
 .project-info {
   padding: 24px 26px;
   display: flex;

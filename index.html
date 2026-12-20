@@ -100,6 +100,9 @@
           "C#",
           "SQL",
           "JavaScript",
+          "TypeScript",
+          "React",
+          "TSX",
           "HTML5",
           "CSS3",
           "Tailwind CSS",
@@ -107,6 +110,8 @@
           "MariaDB",
           "Docker",
           "Nginx",
+          "GitHub Actions",
+          "API Integration",
           "WordPress",
           "Godot"
         ]
@@ -549,7 +554,258 @@
           <p class="sr-only" id="filter-status" aria-live="polite"></p>
 
           <div class="projects-grid">
-            <!-- Project 1: Visit Italy -->
+            <!-- DJMyX -->
+            <article class="project-entry reveal-item" data-category="frontend">
+              <a
+                href="https://hugona06.github.io/DJMyX/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-media project-media-djmyx"
+                aria-label="Open DJMyX live app in a new tab"
+                data-i18n-aria="proj.djmyx.previewAria"
+              >
+                <img
+                  src="./Assets/DJMyX.svg"
+                  alt="DJMyX logo featuring a green vinyl deck icon and dark studio backdrop"
+                  width="220"
+                  height="56"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.djmyx.alt"
+                />
+              </a>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span class="project-kind" data-i18n="proj.djmyx.kind"
+                    >Web DJ Studio &amp; Audio Engine</span
+                  >
+                  <span class="project-state" data-i18n="proj.stateLiveApp"
+                    >Live App</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">DJMyX</h3>
+
+                <p class="project-desc" data-i18n="proj.djmyx.desc">
+                  Open-source browser-based DJ studio and stem separator
+                  structured as a monorepo with a custom TypeScript audio engine
+                  (@djmyx/audio-engine) and a React/TSX interface. Integrates
+                  Audius and Jamendo APIs with automated per-track license
+                  validation and attribution, local 2-stem spectral separation
+                  (STFT/DSP) via Web Workers with no backend required, BPM
+                  detection, .WAV export with RIFF metadata, and automated
+                  GitHub Actions deployment.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>TS</li>
+                  <li>TSX</li>
+                  <li>GitHub Actions</li>
+                  <li data-i18n="proj.djmyx.tagApis">API Integration</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="https://hugona06.github.io/DJMyX/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link"
+                    data-i18n="proj.openLive"
+                  >
+                    <span>See It Live</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/hugona06/DJMyX"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link action-link-muted"
+                    data-i18n="proj.viewRepo"
+                  >
+                    <span>View on GitHub</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Chat Game Controller -->
+            <article class="project-entry reveal-item" data-category="desktop">
+              <a
+                href="https://github.com/hugona06/Chat-Game-Controller"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-media project-media-contain"
+                aria-label="Open Chat Game Controller repository on GitHub in a new tab"
+                data-i18n-aria="proj.chatController.previewAria"
+              >
+                <img
+                  src="./Assets/Chat game controller.png"
+                  alt="Screenshot of Chat Game Controller desktop interface showing Twitch and TikTok Live channel cards and start, stop, and F12 pause controls"
+                  width="532"
+                  height="252"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.chatController.alt"
+                />
+              </a>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span
+                    class="project-kind"
+                    data-i18n="proj.chatController.kind"
+                    >Windows Desktop App</span
+                  >
+                  <span class="project-state" data-i18n="proj.stateOpenSource"
+                    >Open Source</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">
+                  Chat Game Controller
+                </h3>
+
+                <p class="project-desc" data-i18n="proj.chatController.desc">
+                  Windows desktop application built in Python that lets Twitch
+                  (anonymous IRC) and TikTok Live viewers control any game in
+                  real time. Includes an F12 panic button, turn-based and chaos
+                  modes, window isolation, per-command async anti-spam queues,
+                  custom input mapping, and rank-based permissions.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>asyncio</li>
+                  <li>CustomTkinter</li>
+                  <li>Win32 &amp; DirectInput</li>
+                </ul>
+
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/hugona06/Chat-Game-Controller"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="action-link"
+                    data-i18n="proj.viewRepo"
+                  >
+                    <span>View on GitHub</span>
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      />
+                      <polyline points="15 3 21 3 21 9" />
+                      <line x1="10" y1="14" x2="21" y2="3" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Godot Indie Game -->
+            <article class="project-entry reveal-item" data-category="gamedev">
+              <div class="project-media project-media-static">
+                <img
+                  src="./Assets/Devster.png"
+                  alt="Screenshot of Devster, an indie video game currently in development with Godot Engine"
+                  width="652"
+                  height="361"
+                  loading="lazy"
+                  decoding="async"
+                  data-i18n-alt="proj.godot.alt"
+                />
+              </div>
+
+              <div class="project-info">
+                <div class="project-topline">
+                  <span class="project-kind" data-i18n="proj.godot.kind"
+                    >Cross-Platform Development</span
+                  >
+                  <span
+                    class="project-state project-state-wip"
+                    data-i18n="proj.stateWip"
+                    >In Development</span
+                  >
+                </div>
+
+                <h3 class="project-name" translate="no">Devster</h3>
+
+                <p class="project-desc" data-i18n="proj.godot.desc">
+                  Personal project currently in active development to deepen
+                  skills in systems architecture, object-oriented programming,
+                  state machines, physics, and scene composition.
+                </p>
+
+                <ul class="tag-row" aria-label="Technologies used">
+                  <li>Godot Engine</li>
+                  <li>Gameplay Logic</li>
+                  <li>Scene Architecture</li>
+                </ul>
+
+                <div class="project-actions">
+                  <span class="private-badge" data-i18n="proj.godot.private">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    Private repository — in active development
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Visit Italy -->
             <article class="project-entry reveal-item" data-category="frontend">
               <a
                 href="./visit%20italy/index.html"
@@ -637,7 +893,7 @@
               </div>
             </article>
 
-            <!-- Project 2: La Cúpula -->
+            <!-- La Cúpula -->
             <article class="project-entry reveal-item" data-category="frontend">
               <a
                 href="./Cupula/Index.html"
@@ -723,151 +979,6 @@
                 </div>
               </div>
             </article>
-
-            <!-- Project 3: Chat Game Controller -->
-            <article class="project-entry reveal-item" data-category="desktop">
-              <a
-                href="https://github.com/hugona06/Chat-Game-Controller"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-media project-media-contain"
-                aria-label="Open Chat Game Controller repository on GitHub in a new tab"
-                data-i18n-aria="proj.chatController.previewAria"
-              >
-                <img
-                  src="./Assets/Chat game controller.png"
-                  alt="Screenshot of Chat Game Controller desktop interface showing Twitch and TikTok Live channel cards and start, stop, and F12 pause controls"
-                  width="532"
-                  height="252"
-                  loading="lazy"
-                  decoding="async"
-                  data-i18n-alt="proj.chatController.alt"
-                />
-              </a>
-
-              <div class="project-info">
-                <div class="project-topline">
-                  <span
-                    class="project-kind"
-                    data-i18n="proj.chatController.kind"
-                    >Windows Desktop App</span
-                  >
-                  <span class="project-state" data-i18n="proj.stateOpenSource"
-                    >Open Source</span
-                  >
-                </div>
-
-                <h3 class="project-name" translate="no">
-                  Chat Game Controller
-                </h3>
-
-                <p class="project-desc" data-i18n="proj.chatController.desc">
-                  Windows desktop application built in Python that lets Twitch
-                  (anonymous IRC) and TikTok Live viewers control any game in
-                  real time. Includes an F12 panic button, turn-based and chaos
-                  modes, window isolation, per-command async anti-spam queues,
-                  custom input mapping, and rank-based permissions.
-                </p>
-
-                <ul class="tag-row" aria-label="Technologies used">
-                  <li>Python</li>
-                  <li>asyncio</li>
-                  <li>CustomTkinter</li>
-                  <li>Win32 &amp; DirectInput</li>
-                </ul>
-
-                <div class="project-actions">
-                  <a
-                    href="https://github.com/hugona06/Chat-Game-Controller"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="action-link"
-                    data-i18n="proj.viewRepo"
-                  >
-                    <span>View on GitHub</span>
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-                      />
-                      <polyline points="15 3 21 3 21 9" />
-                      <line x1="10" y1="14" x2="21" y2="3" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 4: Godot Indie Game -->
-            <article class="project-entry reveal-item" data-category="gamedev">
-              <div class="project-media project-media-static">
-                <img
-                  src="./Assets/Devster.png"
-                  alt="Screenshot of Devster, an indie video game currently in development with Godot Engine"
-                  width="652"
-                  height="361"
-                  loading="lazy"
-                  decoding="async"
-                  data-i18n-alt="proj.godot.alt"
-                />
-              </div>
-
-              <div class="project-info">
-                <div class="project-topline">
-                  <span class="project-kind" data-i18n="proj.godot.kind"
-                    >Cross-Platform Development</span
-                  >
-                  <span
-                    class="project-state project-state-wip"
-                    data-i18n="proj.stateWip"
-                    >In Development</span
-                  >
-                </div>
-
-                <h3 class="project-name" translate="no">Devster</h3>
-
-                <p class="project-desc" data-i18n="proj.godot.desc">
-                  Personal project currently in active development to deepen
-                  skills in systems architecture, object-oriented programming,
-                  state machines, physics, and scene composition.
-                </p>
-
-                <ul class="tag-row" aria-label="Technologies used">
-                  <li>Godot Engine</li>
-                  <li>Gameplay Logic</li>
-                  <li>Scene Architecture</li>
-                </ul>
-
-                <div class="project-actions">
-                  <span class="private-badge" data-i18n="proj.godot.private">
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                    </svg>
-                    Private repository — in active development
-                  </span>
-                </div>
-              </div>
-            </article>
           </div>
         </div>
       </section>
@@ -902,6 +1013,9 @@
                 <li>C#</li>
                 <li>SQL</li>
                 <li>API REST</li>
+                <li data-i18n="stack.apiUsage" translate="yes">
+                  API Integration
+                </li>
               </ul>
             </div>
 
@@ -911,6 +1025,8 @@
               </h3>
               <ul class="stack-tags" translate="no">
                 <li>JavaScript ES6+</li>
+                <li>TypeScript (TS)</li>
+                <li>React (TSX)</li>
                 <li>HTML5</li>
                 <li>CSS3</li>
                 <li>Tailwind CSS</li>
@@ -930,6 +1046,7 @@
                 <li>Nginx</li>
                 <li>WSL</li>
                 <li>Git &amp; GitHub</li>
+                <li>GitHub Actions</li>
                 <li>CI/CD</li>
               </ul>
             </div>
